@@ -1,0 +1,26 @@
+Production upload checklist for igorsemenov.ru
+
+1. Open GitHub repository:
+   https://github.com/isemenow/igorsemenov-site
+
+2. Upload and replace these files from the archive:
+   - index.html
+   - assets/profile.jpg
+   - robots.txt
+   - sitemap.xml
+   - llms.txt
+
+3. Commit changes:
+   Commit message: Frontend polish and ambient background
+
+4. Wait for Vercel auto-deploy:
+   Usually 1-2 minutes.
+
+5. Check:
+   - https://igorsemenov.ru
+   - mobile width
+   - narrow browser window
+   - link mailto:isemenow@gmail.com
+   - robots.txt: https://igorsemenov.ru/robots.txt
+   - sitemap.xml: https://igorsemenov.ru/sitemap.xml
+   - llms.txt: https://igorsemenov.ru/llms.txt
