@@ -847,6 +847,58 @@
       }
     }
 
+
+    /* Metric block fix: prevent labels from overlapping large numbers */
+    .metric {
+      grid-template-columns: minmax(260px, 0.72fr) minmax(260px, 1fr) !important;
+      column-gap: 28px;
+      align-items: center;
+    }
+    .metric strong {
+      display: block;
+      white-space: nowrap;
+      font-size: clamp(56px, 7.2vw, 92px);
+      line-height: .88;
+      letter-spacing: -.065em;
+      max-width: 100%;
+    }
+    .metric span {
+      display: block;
+      min-width: 0;
+      font-size: clamp(16px, 1.45vw, 22px);
+      line-height: 1.35;
+      padding-bottom: 0;
+      color: rgba(255,255,255,.70);
+    }
+
+    @media (max-width: 1180px) {
+      .hero-card {
+        max-width: 100%;
+      }
+      .metric {
+        grid-template-columns: minmax(220px, .68fr) minmax(220px, 1fr) !important;
+      }
+      .metric strong {
+        font-size: clamp(54px, 8vw, 82px);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .metric {
+        grid-template-columns: 1fr !important;
+        gap: 10px;
+        align-items: start;
+        padding: 22px 0;
+      }
+      .metric strong {
+        font-size: clamp(56px, 17vw, 78px);
+      }
+      .metric span {
+        font-size: 17px;
+        max-width: 360px;
+      }
+    }
+
   </style>
 </head>
 <body>
